@@ -1,0 +1,10 @@
+Jan 15 08:30:15 webserver sshd[10001]: Accepted password for john from 10.0.1.50 port 45123 ssh2
+Jan 15 08:31:02 webserver sshd[10023]: Accepted password for sarah from 10.0.1.51 port 45200 ssh2
+Jan 15 14:15:30 webserver sshd[10234]: Failed password for admin from 203.0.113.45 port 52000 ssh2
+Jan 15 14:15:33 webserver sshd[10235]: Failed password for admin from 203.0.113.45 port 52001 ssh2
+Jan 15 14:15:36 webserver sshd[10236]: Failed password for admin from 203.0.113.45 port 52002 ssh2
+Jan 15 14:15:39 webserver sshd[10237]: Failed password for admin from 203.0.113.45 port 52003 ssh2
+Jan 15 14:15:42 webserver sshd[10238]: Failed password for root from 203.0.113.45 port 52004 ssh2
+Jan 15 02:47:05 webserver sshd[10499]: Accepted password for john from 10.0.1.50 port 46788 ssh2
+Jan 15 02:47:11 webserver sudo[10500]: john : TTY=pts/0 ; PWD=/home/john ; USER=root ; COMMAND=/bin/bash
+Jan 15 16:22:05 webserver sshd[10789]: Accepted password for john from 10.0.1.50 port 46789 ssh2
